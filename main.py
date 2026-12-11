@@ -9,6 +9,7 @@ LINE = (
 
 
 def main() -> None:
+    assert 1 <= len(LINE) <= 160, "entry must be 1-160 characters"
     out_dir = "/output"
     try:
         os.makedirs(out_dir, exist_ok=True)
